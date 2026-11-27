@@ -1,0 +1,20 @@
+{
+  "name": "zapateria-af",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tienda de zapatos Zapatería AF hecha con React y Vite",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /app.html",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
